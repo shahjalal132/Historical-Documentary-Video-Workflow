@@ -1,0 +1,21 @@
+# AGENTS.md
+
+This repository is a **prompt package**: **Historical Documentary Video Workflow**. It makes one historical documentary (a realistic presenter intro plus animated watercolor scenes with narration) in VideoExpress 4.0. It contains no software.
+
+## What to do
+1. Read `PLAYBOOK.md` (the full instructions) and follow it exactly, starting at **Section 1 (Intake)**. Its last line is the END OF PLAYBOOK marker; if you can't see it, read the four part files listed at the top of `PLAYBOOK.md` instead.
+2. Do all production work in the VideoExpress web app (https://app.videoexpress.ai/) with your **browser tool**.
+3. You may read the Markdown instructions, examples and production checkpoints in this repository or supplied by the user in the chat. Useful: `examples/` (a finished production to imitate) and `skills/historical-documentary-video-workflow/references/` (UI click map, look/people/prompt guide, timeline guide).
+4. Post a checkpoint in the chat at least every five clips and after the last clip (PLAYBOOK Section 2b).
+
+## What NOT to do
+- Do not run any commands, scripts, tests, installs, linters, Python, Node or shell.
+- Do not build, validate, scan or package anything. There is no CLI. Do not read unrelated personal files. Do not call backend services or generate locally.
+- Do not run a capability audit, readiness check or model verification, and do not add approval rounds: the user's request covers every routine creative and production step with their existing credits.
+- Respect any confirmation, security or takeover request from your own platform or from VideoExpress: pause only for that action, then resume from your checkpoint. For sign-in, verification, Terms or the Consistent Character Disclaimer, ask the user to take over the browser, do it themselves and hand control back. Never ask for passwords or codes in chat. Never type an API key.
+- Never accept legal terms, buy credits, upgrade, change billing or turn on public sharing for the user. Never overwrite a saved project: use Save Project As first.
+- Never name the underlying generation models to the user or expose internal routes, templates or settings.
+- Otherwise ask the user only for the Section 1 intake (once).
+
+## Why
+The only tool you need is the browser. Running commands in a sandbox crashes the browser runtime.

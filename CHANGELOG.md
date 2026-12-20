@@ -1,0 +1,37 @@
+# Changelog
+
+## 4.0.0-rc1 (2026-12-20): rewrite for VideoExpress 4.0 in the playbook layout
+
+The Historical Documentary workflow, rebuilt for VideoExpress 4.0 and packaged like the other playbook repos (a short `SYSTEM_PROMPT.md` loader, a full `PLAYBOOK.md` with an END OF PLAYBOOK marker, four part files, ChatGPT setup, compact prompt, agent files, docs, an example and a skill). The previous workflow (rev 25e4ac3, 3.5 interface) is replaced; its story rules, locks and timeline ideas are kept where they still apply.
+
+**Tested on the VideoExpress dev server only (2026-12-19).** Production is not verified.
+
+### What changed in how it works
+
+| Area | Previous | Now | Why / evidence |
+|---|---|---|---|
+| Packaging | One `SYSTEM_PROMPT.md` with everything | Short loader prompt + `PLAYBOOK.md` + four parts + compact backup + ChatGPT setup + AGENTS/CLAUDE | Same layout as the other playbook repos; the loader works around pasted-prompt length limits |
+| Operating rules | Browser rules scattered | Section 0: no preflight, no approval rounds, platform confirmations respected, Full access note, ledger and checkpoints, resume block | Matches the playbook house style; resumable sessions |
+| Narration | Generate in app.clonevoice.ai, import via My CloneVoice.ai Audio | Import Media → Text to Speech Integration → CloneVoice.ai (System, Ethan Sterling, Boost Similarity on); old route kept as fallback; the agent never enters keys | Worked in the run (37.6 s). Needs the user's key connected |
+| Presenter reference | Save Image → pick it as Reference Photo | **Save character** once, **Use Character** for each scene | Verified: Use Character fills Reference Photo 1 |
+| Presenter realism | "photorealistic … natural skin texture", Creative mode on | "Real photograph, not a render", camera/lens/light, explicit skin detail, "never waxy…", **Creative mode off** | Manual QA: first version looked plastic; fixed in the new sheet and keyframes |
+| Face sharpness | Not addressed; push-in on intro B | Locked-off camera, "tack-sharp … no smoothing, no motion blur, no focus drift", no camera moves while speaking | Manual QA: face was blurry; new clips are sharp at 1, 4 and 8 s |
+| Documentary clip prompts | `Total duration`, `SHOT 1 (0-3s)` blocks | One flowing present-tense paragraph with "Hard cut to…"; no timestamps | 4.0 prompt guidance (no timestamps or bullets); all cuts rendered |
+| Documentary audio | Generated with sound, volume set to 0 on the timeline | **Video Only (No Sound)**; no mute step | Silent clips have no audio track |
+| People in scenes | One shared costume for all workers | **People lock**: every person has own age, face, build, hair and garment | Manual QA: workers looked like twins in identical clothes; fixed in all scenes |
+| Keyframe checks | Inspect keyframes | Also painted dates, counts, twin people, face texture; regenerate once | Eiffel D4 painted "1887"; "exactly four" made it worse |
+| Clip length | about 5 s per scene | 5–7 s; 7–8 s for several people or actions | 5 s with four people was static; 7 s with one cut moved |
+| Timeline | Drag, mute, cut | Right-click Add to Timeline, **Auto Align Clips**, exact narration start, Cut, Delete | Worked in the run; dropped audio lands at a random time |
+| Project safety | Not mentioned | **Save Project As** before any edit | Plain Save overwrites the last loaded project |
+| Concurrency | Not mentioned | About three video jobs at once; wait and retry | Seen in tests |
+| Delivery | "Stop after export" | Real-status delivery message, ledger, resume block, troubleshooting table | Playbook house style |
+
+Unchanged: the four intake questions and defaults, the history + construction story structure, narration generated once and never edited, the watercolor style lock, the clothing, movement, equipment and architecture locks, the final cut at the audio's right edge, save and export without download, the visible browser, no sharing, no routine playback.
+
+### Not yet verified
+- The production server (labels, voice IDs, the CloneVoice integration).
+- Vertical 9:16 end to end; films longer than 60 seconds; other topics.
+- Whether right-click **Properties / Resize and move** sets an exact audio start time (the run set it through the timeline model, not the visible UI).
+- A listening review of pronunciation and voice match.
+
+Evidence: the Eiffel Tower dev run and fix pass (`examples/eiffel-tower.md`) and the image-to-video / text-to-video tests of 2026-12-19.
