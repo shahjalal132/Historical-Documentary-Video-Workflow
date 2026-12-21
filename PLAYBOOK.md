@@ -126,7 +126,7 @@ Nathan Cole is a fictional male documentary presenter, age 25, with light-medium
 
 Repeat this exact anchor in every speaking clip's Video and Audio Prompt:
 
-> VOICE ANCHOR — Nathan Cole: An adult American man in his mid-twenties, speaking English with a natural General American accent, a warm clear medium pitch, smooth forward resonance, crisp consonants and polished diction. He maintains calm authority through steady pacing, controlled emphasis, subtle downward inflection and brief phrase pauses, with a friendly, confident documentary delivery. Maintain the same accent, pitch, tone, rhythm, vocal texture and vocal character consistently throughout the clip.
+> VOICE ANCHOR — Nathan Cole: Warm, medium-low baritone General American male voice (late 30s–40s). Smooth, resonant, crisp diction. Steady documentary pace (~150 WPM) with clean pauses, authoritative yet calm tone, subtle emphasis on key facts, and studio-clean clarity.
 
 If the user changes the presenter or voice, write one new identity description and one anchor, then repeat them unchanged. A voice anchor improves consistency but does not guarantee an identical voice. The host's native generated speech is separate from the documentary narration.
 
