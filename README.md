@@ -23,7 +23,7 @@ Your AI agent does the rest inside [VideoExpress](https://app.videoexpress.ai/).
    | Question | Default |
    |---|---|
    | Idea/Script | A historical topic, or your own script ("surprise me" picks one, "give me ideas" offers three) |
-   | Character | Daniel Reed, a fictional presenter with a calm American English voice |
+   | Character | Nathan Cole, a fictional 25-year-old presenter in a white formal shirt with a calm American English voice |
    | Ratio | Landscape 16:9; Vertical 9:16 is also supported |
    | Duration | 60 seconds total including the intro, up to 5 minutes |
 

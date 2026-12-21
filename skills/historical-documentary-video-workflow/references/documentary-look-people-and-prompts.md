@@ -4,8 +4,8 @@ A working guide for writing the prompts in `PLAYBOOK.md` Sections 3, 4 and 6. Ev
 
 ## Prompt skeletons
 
-**Presenter image** (Photorealistic, Creative mode off, Use Character set):
-`Real photograph, not a render: a candid documentary still in landscape frame. Exactly one man, the presenter from the reference: [age, hair, stubble, clothing]. He stands [where] at the [left/right] third of the frame, framed from [mid-thigh/waist] up, [closed mouth, expression, relaxed hands]. Behind him [landmark with full geometry]. Shot on a full-frame camera with a 50 mm lens in soft [light], [face in sharp focus]. True-to-life skin with visible pores, fine lines at the eyes, faint uneven tone, individual stubble hairs and matte skin; real linen creases. Unretouched documentary photo look, never waxy, glossy, airbrushed or plastic.`
+**Presenter image** (`Image Type: Human`, Creative mode OFF, Auto-enhance OFF; use `Use Character` for presenter scenes):
+`Ordinary everyday handheld smartphone photograph taken with a 24 mm wide phone camera by a friend standing a few feet away at [location]. [Exactly one man, the 25-year-old presenter from the reference: short dark brown hair, faint stubble, crisp plain white formal cotton button-front dress shirt (top button open, natural fabric bunching), charcoal trousers]. He stands [where] at the [left/right] third of the frame, framed from [mid-thigh/waist] up, [closed mouth, relaxed friendly expression, natural hands]. Crucially authentic smartphone optics: deep depth of field so [landmark with full geometry] remains sharply detailed with NO fake creamy portrait bokeh. Natural daylight exposure with slightly imperfect shadows, completely unretouched human skin with visible pores, faint eye lines, slight natural asymmetry, stray hairs and zero studio polish. Never waxy, glossy, airbrushed or plastic. Looks like a real unedited location photo.`
 
 **Presenter video:** `[Shot], camera locked off on a tripod. Use the supplied image as the opening frame; this is real documentary camera footage, not animation. The presenter … says in a warm, friendly American voice, "[line]" His lips and jaw move in natural sync with each word, he blinks naturally, [one gesture], and finishes with [closing expression]. His face stays tack-sharp and in focus in every frame, with the same real skin texture as the opening image: visible pores, fine lines, stubble hairs, matte skin, no smoothing, no motion blur and no focus drift. [VOICE ANCHOR in one sentence]. [What stays still]. Quiet [ambience]. No music, no on-screen text.`
 
@@ -17,7 +17,7 @@ A working guide for writing the prompts in `PLAYBOOK.md` Sections 3, 4 and 6. Ev
 
 | Defect found in manual QA | Cause | Fix now in the playbook |
 |---|---|---|
-| Presenter looked plastic | "professional photorealistic … soft even studio light" with Creative mode on | "Real photograph, not a render", camera and lens, directional light, explicit skin detail, "never waxy…", Creative mode off |
+| Presenter looked plastic / fake portrait bokeh | "50 mm cinematic DSLR, soft directional light" with `Photorealistic (Cinematic)` | Locked V4 style: `Image Type: Human`, Creative mode OFF, 24 mm handheld smartphone deep-DOF prompt with NO fake creamy bokeh and unretouched daylight skin |
 | Presenter face blurry in the clip | The video step softens faces; one clip had a slow push-in | Locked-off camera, "tack-sharp … no smoothing, no motion blur and no focus drift", no camera moves while speaking |
 | Workers looked like twins in identical clothes | One shared outfit line for the whole group, no individual faces | The people lock: own age, face, build, hair and garment for each person; "no two people look alike"; name each by traits in the video |
 | A date painted in a keyframe | The image prompt began with a year ("1887, …") | Write the period inside the sentence ("in the 1880s"); blank-margin line |

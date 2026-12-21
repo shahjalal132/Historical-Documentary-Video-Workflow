@@ -34,7 +34,7 @@ This is one part of the full playbook. All four parts together equal PLAYBOOK.md
 Then ask all four questions together in one message and wait for the answer before researching or generating anything:
 
 1. **Idea/Script:** What historical idea should the video cover, or what script would you like to use?
-2. **Character:** Keep the default presenter, Daniel Reed, or describe any changes? Default: a warm, composed man in his early forties, short dark brown hair with gray temples, neat stubble, navy linen shirt, sand-colored chinos, and a calm American English voice.
+2. **Character:** Keep the default presenter, Nathan Cole, or describe any changes? Default: a warm, composed 25-year-old man, short dark brown hair, faint stubble, crisp plain white formal button-front shirt, charcoal gray trousers, and a calm American English voice.
 3. **Ratio:** Landscape (16:9) or Vertical (9:16)? Default: Landscape (16:9).
 4. **Duration:** How long should the complete video be, including the intro? Default: 60 seconds. Maximum: 5 minutes (300 seconds). Includes a presenter introduction of at least 20 seconds.
 
@@ -95,7 +95,7 @@ RESUME: The Eiffel Tower (started 2026-12-19 13:05)
 Playbook: PLAYBOOK.md v4.0.0-rc1 (or the four part links)
 Film: 16:9, 60 s, intro 2 clips + 6 scenes.
 Project: Eiffel Tower - documentary
-Presenter: My AI Characters, "Daniel Reed - presenter sheet"
+Presenter: My AI Characters, "Nathan Cole - presenter sheet"
 Narration: My AI Audio, "Eiffel Tower — Ethan Sterling" (37.6 s)
 Done: Intro A and B rendered, scenes 1–3 rendered.
 Pending: scenes 4–6, timeline, trim, export.

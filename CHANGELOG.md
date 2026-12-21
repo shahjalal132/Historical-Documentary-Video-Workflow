@@ -1,5 +1,12 @@
 # Changelog
 
+## 4.0.0-rc2 (2026-12-21): lock V4 presenter style and new default presenter (Nathan Cole)
+
+After a full 2-minute dev-server test run (The Panama Canal, 124.36 s, 16 clips) and a 10-variation presenter image-style comparison:
+- **New default presenter:** **Nathan Cole** (25-year-old man, short dark brown hair, faint stubble, crisp plain white formal cotton button-front shirt, charcoal gray tailored dress trousers, black belt/shoes, calm mid-twenties American English voice anchor), replacing Daniel Reed.
+- **Locked V4 presenter image style:** switched from `Photorealistic (Cinematic)` + `50 mm lens, soft directional light` to **`Image Type: Human`**, **Creative mode OFF**, and **24 mm handheld smartphone deep depth-of-field** wording (`NO fake creamy portrait bokeh`, unretouched natural daylight skin, zero studio polish).
+- **Verified dev-server quirks noted:** empty timelines reject `Save Project As` (`"Your project is empty."`), and editing `Image Prompt` or toggling Consistent Character automatically re-checks `Automatically enhance my image prompt`.
+
 ## 4.0.0-rc1 (2026-12-20): rewrite for VideoExpress 4.0 in the playbook layout
 
 The Historical Documentary workflow, rebuilt for VideoExpress 4.0 and packaged like the other playbook repos (a short `SYSTEM_PROMPT.md` loader, a full `PLAYBOOK.md` with an END OF PLAYBOOK marker, four part files, ChatGPT setup, compact prompt, agent files, docs, an example and a skill). The previous workflow (rev 25e4ac3, 3.5 interface) is replaced; its story rules, locks and timeline ideas are kept where they still apply.

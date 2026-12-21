@@ -31,7 +31,7 @@ Name a historical subject and your AI makes a documentary about its history and 
 
 1. **Connect CloneVoice** in your VideoExpress profile and sign in to https://app.videoexpress.ai/.
 2. **Open a new chat that can operate a browser** (ChatGPT desktop: a Work chat) and **paste the short system prompt below.** It tells the AI to open the full playbook from the public GitHub repo, or its four parts if the page comes back cut off. No GitHub login is needed.
-3. **Answer its four questions:** the idea or script, the presenter (default Daniel Reed), the ratio and the total duration. Or fill in the lines at the bottom of the prompt before you send it.
+3. **Answer its four questions:** the idea or script, the presenter (default Nathan Cole, 25, white formal shirt), the ratio and the total duration. Or fill in the lines at the bottom of the prompt before you send it.
 4. **That's it.** The AI researches the subject, makes the presenter, the narration and every scene, assembles and trims the timeline, saves the project under its own name and exports it, posting a progress checkpoint along the way so a stopped session can resume. It asks you to take over the browser only to sign in, verify, or click a one-time Terms or Consistent Character disclaimer, and it pauses for any confirmation your AI app itself requires.
 5. **Get the film** from **My Videos** in VideoExpress (hosted for up to 50 days). The AI does not download it.
 

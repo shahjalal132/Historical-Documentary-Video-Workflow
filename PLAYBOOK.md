@@ -45,7 +45,7 @@ This playbook is your complete instruction set. Everything you need is written h
 Then ask all four questions together in one message and wait for the answer before researching or generating anything:
 
 1. **Idea/Script:** What historical idea should the video cover, or what script would you like to use?
-2. **Character:** Keep the default presenter, Daniel Reed, or describe any changes? Default: a warm, composed man in his early forties, short dark brown hair with gray temples, neat stubble, navy linen shirt, sand-colored chinos, and a calm American English voice.
+2. **Character:** Keep the default presenter, Nathan Cole, or describe any changes? Default: a warm, composed 25-year-old man, short dark brown hair, faint stubble, crisp plain white formal button-front shirt, charcoal gray trousers, and a calm American English voice.
 3. **Ratio:** Landscape (16:9) or Vertical (9:16)? Default: Landscape (16:9).
 4. **Duration:** How long should the complete video be, including the intro? Default: 60 seconds. Maximum: 5 minutes (300 seconds). Includes a presenter introduction of at least 20 seconds.
 
@@ -106,7 +106,7 @@ RESUME: The Eiffel Tower (started 2026-12-19 13:05)
 Playbook: PLAYBOOK.md v4.0.0-rc1 (or the four part links)
 Film: 16:9, 60 s, intro 2 clips + 6 scenes.
 Project: Eiffel Tower - documentary
-Presenter: My AI Characters, "Daniel Reed - presenter sheet"
+Presenter: My AI Characters, "Nathan Cole - presenter sheet"
 Narration: My AI Audio, "Eiffel Tower — Ethan Sterling" (37.6 s)
 Done: Intro A and B rendered, scenes 1–3 rendered.
 Pending: scenes 4–6, timeline, trim, export.
@@ -122,21 +122,21 @@ Production record: [paste the script, scene plan, locks and prompts here]
 
 ### 3a. Default presenter and voice
 
-Daniel Reed is a fictional male documentary presenter, age 42, with light-medium skin, hazel eyes, short neatly combed dark brown hair with slight gray at the temples, a defined oval face, straight nose, natural smile lines and neat short dark stubble. He wears a plain navy blue linen button-front shirt with the collar open and sleeves neatly rolled to just below his elbows, sand-colored tailored chinos, a simple brown leather belt and brown leather casual shoes. His shirt is tucked in. He has no visible jewelry. His build is average and fit, and his manner is warm, composed and approachable.
+Nathan Cole is a fictional male documentary presenter, age 25, with light-medium skin, dark hazel eyes, short neatly styled natural dark brown hair, a clean oval face, straight nose, subtle smile lines and light faint stubble. He wears a crisp plain white formal cotton button-front dress shirt with the top collar button open and cuffs neatly buttoned at the wrists, tucked into charcoal gray tailored dress trousers, a simple black leather belt and black leather dress shoes. He has no visible jewelry. His build is average and fit, and his manner is warm, composed and approachable.
 
 Repeat this exact anchor in every speaking clip's Video and Audio Prompt:
 
-> VOICE ANCHOR — Daniel Reed: An adult American man in his early forties, speaking English with a natural General American accent, a warm medium-low pitch, smooth forward resonance, crisp consonants and polished diction. He maintains calm authority through steady pacing, controlled emphasis, subtle downward inflection and brief phrase pauses, with a friendly, confident documentary delivery. Maintain the same accent, pitch, tone, rhythm, vocal texture and vocal character consistently throughout the clip.
+> VOICE ANCHOR — Nathan Cole: An adult American man in his mid-twenties, speaking English with a natural General American accent, a warm clear medium pitch, smooth forward resonance, crisp consonants and polished diction. He maintains calm authority through steady pacing, controlled emphasis, subtle downward inflection and brief phrase pauses, with a friendly, confident documentary delivery. Maintain the same accent, pitch, tone, rhythm, vocal texture and vocal character consistently throughout the clip.
 
 If the user changes the presenter or voice, write one new identity description and one anchor, then repeat them unchanged. A voice anchor improves consistency but does not guarantee an identical voice. The host's native generated speech is separate from the documentary narration.
 
 ### 3b. Presenter realism and sharpness
 
-Photorealistic people come out smooth, waxy and soft unless the prompt asks for real photographic detail. Use this wording in the character sheet and every presenter scene image:
+Photorealistic people come out smooth, waxy, and overly polished with fake creamy portrait bokeh when prompted as "50 mm cinematic DSLR" or `Photorealistic (Cinematic)`. Lock in the verified **V4 handheld smartphone deep-DOF style** (`Image Type: Human`, **Use Creative mode OFF**, **Automatically enhance my image prompt OFF**) in every presenter scene image (and adapt the backdrop for the studio character sheet):
 
-> Real photograph, not a render or illustration. Shot on a full-frame camera with a 50 mm lens in soft directional natural light, face in sharp focus. True-to-life skin with visible pores, fine lines at the eyes and forehead, faint uneven tone, small natural asymmetries, individual stubble hairs and matte skin; real linen creases. Unretouched documentary photo look, never waxy, glossy, airbrushed or plastic.
+> Ordinary everyday handheld smartphone photograph taken with a 24 mm wide phone camera by a friend standing a few feet away. Deep depth of field so the background remains sharply detailed with NO fake creamy portrait bokeh. Natural daylight exposure with slightly imperfect shadows, completely unretouched human skin with visible pores, faint eye lines, slight natural asymmetry, stray hairs and natural cotton shirt creases and bunching. Looks like a real unedited location photo, zero studio polish, never waxy, glossy, airbrushed or plastic.
 
-Keep **Use Creative mode OFF** for photorealistic presenter images. In every speaking video prompt lock the camera and protect the face:
+Keep **Image Type: Human** and **Use Creative mode OFF** for presenter images (re-check **Automatically enhance my image prompt** stays **OFF** after editing the prompt or enabling Consistent Character). In every speaking video prompt lock the camera and protect the face:
 
 > Camera locked off on a tripod. His face stays tack-sharp and in focus in every frame, with the same real skin texture as the opening image: visible pores, fine lines, stubble hairs, matte skin, no smoothing, no motion blur and no focus drift.
 
@@ -183,9 +183,9 @@ Do not begin an image prompt with a year (for example "1887, …"): this can pai
 ## 4. THE PRESENTER: SHEET → SAVED CHARACTER → SCENE IMAGE → SPEAKING CLIP
 
 1. **Project first.** Open VideoExpress and use **Save Project As** with a new name for this production. Then open Create with AI → **Create Video From Prompt**. Set the chosen ratio.
-2. **Character sheet.** In Image Prompt describe a photorealistic character reference sheet: full-body front view, front portrait and three-quarter portrait of the same presenter, identical face and wardrobe, plain neutral light-gray studio background, accurate hands, no labels. Include the complete identity (3a) and the realism wording (3b). Adapt the panel arrangement to the ratio. Image Type: Photorealistic (Cinematic). **Use Creative mode OFF.** Automatically enhance my image prompt OFF. Click **Create Image** and wait for the image.
+2. **Character sheet.** In Image Prompt describe an unretouched everyday photograph character reference sheet: full-body front view, front portrait and three-quarter portrait of the same presenter, identical face and wardrobe, plain neutral light-gray studio background, accurate hands, no labels. Include the complete identity (3a) and the unretouched realism wording (3b). Adapt the panel arrangement to the ratio. Image Type: **Human**. **Use Creative mode OFF.** Automatically enhance my image prompt OFF. Click **Create Image** and wait for the image.
 3. **Inspect** identity, clothing, hands and skin realism at full size. Regenerate once with stronger skin wording if the skin looks smooth or plastic.
-4. **Save the character.** Hover the sheet and click **Save character**, title it "Daniel Reed - presenter sheet" (or the new presenter's name), and verify the confirmation that it was saved to **My AI Characters**. Record the title in the ledger.
+4. **Save the character.** Hover the sheet and click **Save character**, title it "Nathan Cole - presenter sheet" (or the new presenter's name), and verify the confirmation that it was saved to **My AI Characters**. Record the title in the ledger.
 5. **Presenter scene image.** Tick **Use Consistent Character**, click **Use Character**, select the saved character and click **Choose**. Verify the thumbnail in Reference Photo 1. Do not use the sheet itself as a scene. Image Type is locked while Consistent Character is on.
 6. Write one scene with exactly one presenter at the subject's location with the realism wording (3b): framing (mid-thigh or waist up), closed mouth, relaxed hands, the landmark's full geometry (3h), light and background. Keep the face and the defining landmark features legible in the ratio. Click **Create Image**.
 7. **Inspect** the result at full size: one man only, identity matches the sheet, face sharp and textured, landmark correct. Regenerate once if not. The results strip advances automatically as images arrive, so click the intended image to make it the selected slide before **Create Video**.
@@ -196,7 +196,7 @@ Do not begin an image prompt with a year (for example "1887, …"): this can pai
 
 Example opening line for the first intro clip (not the complete intro):
 
-> Daniel Reed says: "Hello everyone! Today, I'm standing in front of the majestic Taj Mahal, here in Agra, India."
+> Nathan Cole says: "Hello everyone! Today, I'm standing in front of the majestic Taj Mahal, here in Agra, India."
 
 Continue with a second speaking clip giving historical context and introducing the building process, written for the chosen topic; do not repeat the greeting.
 
