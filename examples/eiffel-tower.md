@@ -1,5 +1,7 @@
 # Example production: The Eiffel Tower
 
+> **Made with v4.0.0-rc1.** It uses the earlier presenter (Daniel Reed) and the earlier presenter photo wording. For rc2, use Nathan Cole and the Section 3a/3b identity, voice anchor and smartphone realism wording from `PLAYBOOK.md`; the scene, people, narration and timeline prompts still apply.
+
 A complete production built exactly to `PLAYBOOK.md`, from the dev-server run of 2026-12-19 and its fix pass. These are the **final** prompts (after manual QA fixed the plastic presenter, the blurry face, the twin workers and the painted dates). Copy the shape, not the facts: rewrite the identity, period, people and actions for your own subject.
 
 Dev-server numbers: 2 intro clips (10.125 s each) + 6 scenes, narration 37.6 s, export 57.9 s, 1920×1080. Not yet checked on production.

@@ -1,10 +1,10 @@
-# Historical Documentary Video Workflow: VideoExpress 4.0 (v4.0.0-rc1)
+# Historical Documentary Video Workflow: VideoExpress 4.0 (v4.0.0-rc2)
 
 **Name a historical subject and get back a documentary that explains its history and how it was built: a realistic presenter introduction, then animated antique-watercolor scenes with Ethan Sterling narration, exported as a finished video.**
 
 Your AI agent does the rest inside [VideoExpress](https://app.videoexpress.ai/). It researches the subject, writes the script and the scene plan, makes a realistic presenter and saves him as a reusable character, generates two speaking intro clips with one consistent voice, creates the narration with the CloneVoice integration, makes every watercolor keyframe and animated clip (a different face and outfit for every person on screen), assembles the timeline, cuts the video exactly at the end of the narration and exports it. No audits and no approval rounds for routine creative steps: one reply from you, one finished video back.
 
-> **Status: release candidate (v4.0.0-rc1, 2026-12-20).** Rewritten for VideoExpress 4.0 and tested end to end on the **dev server only** (The Eiffel Tower, 57.9 s). Production has not been checked yet. See [CHANGELOG.md](CHANGELOG.md) for what changed and what is not yet verified.
+> **Status: release candidate (v4.0.0-rc2, 2026-12-20).** Rewritten for VideoExpress 4.0 and tested end to end on the **dev server only** (The Eiffel Tower, 57.9 s). Production has not been checked yet. See [CHANGELOG.md](CHANGELOG.md) for what changed and what is not yet verified.
 
 **Community page:** Historical Documentary Video Workflow (see [docs/community-entry.md](docs/community-entry.md))
 
@@ -36,7 +36,7 @@ Routine creative and production steps need no approval from you. The agent comes
 
 | Stage | What the agent does in VideoExpress |
 |---|---|
-| Plan | Research (facts versus staging choices), two-part story (history, then construction), intro lines, narration script, scene plan with planned seconds, locks, project name (**Save Project As** first, never overwriting) |
+| Plan | Research (facts versus staging choices), two-part story (history, then construction), intro lines, narration script, scene plan with planned seconds, locks, project name (**Save Project As** under a new name, never overwriting) |
 | Presenter | A realistic character sheet (real-photograph wording, Creative mode off) is saved with **Save character**. Each scene uses **Use Character**. Faces are checked at full size for real skin texture |
 | Intro | Two 10-second speaking clips (at least 20 s) with one voice anchor, a locked-off camera and a sharp face. The host speaks natively |
 | Narration | **Import Media → Text to Speech Integration → CloneVoice.ai**, category System, Ethan Sterling, generated once and never edited |

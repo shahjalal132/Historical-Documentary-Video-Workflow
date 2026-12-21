@@ -13,7 +13,7 @@ Timeline toolbar and menus (seen live): **Undo/Redo**, **Auto Align Clips**, **C
 Open **Media Library → My AI Videos**. Identify each clip by role, ID and creation time (Section 2b). Confirm every required clip shows completed.
 
 ### 7b. Build the timeline
-1. Confirm the project was created with Save Project As under this production's own name.
+1. If the editor was empty, add the first clip (right-click → **Add to Timeline**) and use **Save Project As** with this production's name at once, before any other edit. Otherwise confirm the browser tab shows this production's own project name.
 2. Add the clips to the upper video track in story order using each clip's right-click **Add to Timeline**: intro clips first, then documentary clips in narration order. Then click **Auto Align Clips** to close gaps.
 3. Add the narration (**My AI Audio**) to the lower track. Dropped audio can land at an arbitrary time. Set its start to the measured intro endpoint (the sum of the intro clip durations): zoom in, use snapping, or the clip's right-click **Properties / Resize and move**, and verify that the left edge equals that point. Keep the entire audio unchanged.
 4. Documentary clips have no audio track (Video Only), so nothing needs muting. Never mute or cut the presenter's speech or the narration.
@@ -72,6 +72,7 @@ Report only what you actually saw on screen: never write a link, duration or cli
 | Audio dropped at the wrong time | Set its start to the intro endpoint (7b step 3) and verify the left edge. |
 | Narration panel asks for an API key, or Ethan Sterling is missing | Stop and ask the user to connect CloneVoice in their profile. Never enter keys. |
 | A name or place is mispronounced | Respell it phonetically and regenerate once: the speaking clip (Section 2a) or the whole narration (Section 5 step 5). |
+| Save Project As says "Your project is empty." | The editor is empty. Add the first clip to the timeline, then use Save Project As with the production's name before any other edit. |
 | Editing started on a loaded project by mistake | Use **Save Project As** with the production's own name right away; the original project must stay unchanged. |
 | Export dialog stays open or "Progress" shows | Click **Close**, never Stop; check **My Videos** after a minute before exporting again. |
 | Total would exceed five minutes | Report the conflict and ask how to proceed; never alter the locked audio. |
@@ -80,4 +81,4 @@ Report only what you actually saw on screen: never write a link, duration or cli
 
 If a step is impossible after a reasonable fix attempt, state the exact limit in one line, deliver everything else, and add the resume block. Your goal is a finished, saved and exported documentary with a realistic presenter, a distinct, period-correct cast, a locked narration and no dead video after the audio. Plans, audits and reports are not the goal.
 
-END OF PLAYBOOK — Historical Documentary Video Workflow — v4.0.0-rc1 — Sections 0–9 complete.
+END OF PLAYBOOK — Historical Documentary Video Workflow — v4.0.0-rc2 — Sections 0–9 complete.

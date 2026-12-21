@@ -5,6 +5,7 @@
 After a full 2-minute dev-server test run (The Panama Canal, 124.36 s, 16 clips) and a 10-variation presenter image-style comparison:
 - **New default presenter:** **Nathan Cole** (25-year-old man, short dark brown hair, faint stubble, crisp plain white formal cotton button-front shirt, charcoal gray tailored dress trousers, black belt/shoes, locked warm medium-low baritone General American voice anchor), replacing Daniel Reed.
 - **Locked V4 presenter image style:** switched from `Photorealistic (Cinematic)` + `50 mm lens, soft directional light` to **`Image Type: Human`**, **Creative mode OFF**, and **24 mm handheld smartphone deep depth-of-field** wording (`NO fake creamy portrait bokeh`, unretouched natural daylight skin, zero studio polish).
+- **Consistency fixes:** version markers bumped to rc2; the voice anchor now matches the 25-year-old presenter and keeps the "same accent, pitch, rhythm" line; Save Project As works with an empty editor (save right after the first clip) across the playbook, skill, agent files and docs; the image-enhancer re-check is in Section 4 steps 2 and 6; a troubleshooting row for "Your project is empty."; the Eiffel example is marked as an rc1 production.
 - **Verified dev-server quirks noted:** empty timelines reject `Save Project As` (`"Your project is empty."`), and editing `Image Prompt` or toggling Consistent Character automatically re-checks `Automatically enhance my image prompt`.
 
 ## 4.0.0-rc1 (2026-12-20): rewrite for VideoExpress 4.0 in the playbook layout

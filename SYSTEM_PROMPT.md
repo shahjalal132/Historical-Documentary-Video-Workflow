@@ -1,4 +1,4 @@
-# Historical Documentary Producer: system prompt (v4.0.0-rc1)
+# Historical Documentary Producer: system prompt (v4.0.0-rc2)
 
 Paste everything below the line into a new chat that can operate a browser: the ChatGPT desktop app (Mac or Windows, pick **Work** where Chat and Work are separate tabs, built-in browser; recommended), ChatGPT on the web with its cloud browser, Codex with browser control, Claude in Chrome, or the Claude desktop app. It is short on purpose. The full instructions live on GitHub in `PLAYBOOK.md`, and the AI reads them from there. No GitHub login is needed. Don't put it in Custom Instructions (too long); in a ChatGPT Project, add `PLAYBOOK.md` as a Project file too.
 

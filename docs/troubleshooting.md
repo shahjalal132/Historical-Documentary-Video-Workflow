@@ -69,6 +69,6 @@ When GitHub is unreachable, paste `PROMPT_COMPACT.md` (about 11,000 characters) 
 | Gaps between clips | Click **Auto Align Clips** on the track. |
 | The Delete key does nothing | Expected: right-click the clip → **Delete**. |
 | Cut or delete removed the wrong thing | Click **Undo** in the timeline toolbar at once and redo the step. |
-| The project looks different from what you saved | The editor keeps the last project loaded. The workflow always uses Save Project As first; if an older project was changed by mistake, reopen it from **Open**. |
+| The project looks different from what you saved | The editor keeps the last project loaded. The workflow always uses Save Project As with a new name before any other edit (after the first clip when the editor is empty); if an older project was changed by mistake, reopen it from **Open**. |
 | The export isn't in My Videos yet | It can take a few minutes; reopen **My Videos**. If a Progress box shows, close it (never Stop). |
 | You wanted a download | The AI doesn't download. Use the download icon next to the film in **My Videos**. |

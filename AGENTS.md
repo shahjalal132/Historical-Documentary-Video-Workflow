@@ -13,7 +13,7 @@ This repository is a **prompt package**: **Historical Documentary Video Workflow
 - Do not build, validate, scan or package anything. There is no CLI. Do not read unrelated personal files. Do not call backend services or generate locally.
 - Do not run a capability audit, readiness check or model verification, and do not add approval rounds: the user's request covers every routine creative and production step with their existing credits.
 - Respect any confirmation, security or takeover request from your own platform or from VideoExpress: pause only for that action, then resume from your checkpoint. For sign-in, verification, Terms or the Consistent Character Disclaimer, ask the user to take over the browser, do it themselves and hand control back. Never ask for passwords or codes in chat. Never type an API key.
-- Never accept legal terms, buy credits, upgrade, change billing or turn on public sharing for the user. Never overwrite a saved project: use Save Project As first.
+- Never accept legal terms, buy credits, upgrade, change billing or turn on public sharing for the user. Never overwrite a saved project: use Save Project As with a new name (right away if another project is loaded, right after the first clip if the editor is empty).
 - Never name the underlying generation models to the user or expose internal routes, templates or settings.
 - Otherwise ask the user only for the Section 1 intake (once).
 

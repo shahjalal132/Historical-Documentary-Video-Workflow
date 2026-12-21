@@ -4,7 +4,7 @@ Controls and quirks used by the Historical Documentary workflow. Seen live on th
 
 ## Top bar
 - **New**, **Open**, **Save** (with a small arrow menu holding **Save Project As** and **Export Project**), **Export Video**, **My Videos**, **My Purchases**, **Public Gallery**, **Workflows**.
-- The project title appears in the browser tab ("Video Express - [project name]"). The editor keeps the last loaded project: **always Save Project As first**, and use the new name.
+- The project title appears in the browser tab ("Video Express - [project name]"). The editor keeps the last loaded project: **always Save Project As with a new name** before any other edit. An empty editor refuses it ("Your project is empty."), so then add the first clip and save immediately.
 - **Save Project As** opens a "Save project" dialog with a Project name field and **Save**. A toast says "Project is successfully saved."
 - **Export Video** opens a dialog: File name, Quality (High), Resolution (FullHD), Format (mp4), **Create**, **Close**. A toast says the movie creation is number N in the queue and will run in the background.
 - **My Videos** lists exports (play, download, delete). A new export can take a few minutes to appear; reopening the dialog refreshes it. Hosted for up to 50 days.

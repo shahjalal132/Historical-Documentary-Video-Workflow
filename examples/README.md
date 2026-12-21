@@ -4,7 +4,7 @@ Copy-ready productions built exactly to `PLAYBOOK.md`: same sections, locks, pro
 
 | Pack | File | Ratio | Length | Clips | Cast |
 |---|---|---|---|---|---|
-| The Eiffel Tower | [eiffel-tower.md](eiffel-tower.md) | Landscape 16:9 | 60 s (57.9 s exported) | 2 intro + 6 scenes | Daniel Reed (presenter), two officials, two engineers, two ironworkers, a driver and a young man, a riveting team of four |
+| The Eiffel Tower | [eiffel-tower.md](eiffel-tower.md) | Landscape 16:9 | 60 s (57.9 s exported) | 2 intro + 6 scenes | Daniel Reed (rc1 presenter; use Nathan Cole for rc2), two officials, two engineers, two ironworkers, a driver and a young man, a riveting team of four |
 
 ## How to use
 

@@ -14,7 +14,7 @@ A working guide for `PLAYBOOK.md` Sections 5 and 7. Verified on the VideoExpress
 Two 10-second intro clips measure **10.125 s each**, so the intro ends at **20.25 s**. Use the measured sum for the narration start, not 20.0.
 
 ## Timeline
-1. After Save Project As, open **Media Library → My AI Videos**.
+1. Make sure this production has its own project (Save Project As, done right after the first clip if the editor was empty), then open **Media Library → My AI Videos**.
 2. Right-click each clip in story order (intro A, intro B, scene 1…N) → **Add to Timeline**. Clips are appended to the upper track (track 1).
 3. Click the track's **Auto Align Clips** to close any gaps (the clips butt end to end).
 4. Open **My AI Audio**, drag the narration onto the lower track (track 2), then set its start to the intro endpoint. In the dev run the dropped audio landed at 15.5 s and was moved to 20.25 s; with the visible UI use zoom and snapping, or right-click → **Properties / Resize and move** (not verified that it takes an exact value), and confirm the left edge by zooming in.

@@ -13,7 +13,7 @@ This is one part of the full playbook. All four parts together equal PLAYBOOK.md
 6. **Read the screen before acting.** After every click, re-read the page (accessibility tree, page text or screenshot) to see what actually happened before the next click. A timeout does not mean the click failed. When a video finishes, a grey toast ("The generation of your AI Video has been successfully completed." with **Show me**) can stay for about 10 seconds and cover the top-right corner of the app: wait for it to go before clicking under it. Never click **Show me** mid-task.
 7. **Never double-submit.** Click **Create Video** exactly once per clip unless the app refused the submission with the "Please wait until your existing videos are generated" message (the account runs about three videos at once; Section 9).
 8. **Keep chat output short, but never rely on memory.** Show the user the brief production card (Section 2), the compact checkpoints (Section 2b: at least every five clips and after the last clip) and the final delivery (Section 8). Every fact you need later (script, locks, scene plan, asset IDs, clip lengths, the project name) goes in the production record and progress ledger (Section 2b), never only in memory.
-9. **Never overwrite a project.** Before any editing, use **Save Project As** with a new name for this production. The editor keeps the last loaded project, and a plain Save would overwrite it.
+9. **Never overwrite a project.** The editor keeps the last loaded project, and a plain Save would overwrite it. Before you change anything in the editor, look at the project name in the browser tab. If another project is loaded, use **Save Project As** with a new name for this production right away, then remove that project's clips from the new copy only. If the editor is empty, Save Project As is refused ("Your project is empty."): add the first clip to the timeline and use **Save Project As** with the new name immediately, before any other edit. Never use plain Save before this production's own project exists.
 10. **Never enter secrets.** Never type, paste or change an API key, password, token or code. If the app asks for one, stop and ask the user to do it.
 11. **Playback.** Do not click Play or start audio/video playback for routine production, duration checks or QA. Use completed status, asset details and the audio clip's full timeline boundaries. If opening a view starts autoplay (for example right after importing speech), pause it immediately. Play media only when the user explicitly asks to hear or watch it.
 12. **Sharing.** **Share this in the public gallery** stays OFF everywhere. Never click Share, create a share link, publish, or change asset visibility unless the user explicitly asks. Share is not part of downloading or importing audio.
@@ -92,7 +92,7 @@ Update it after each accepted generation, each finished editing stage and before
 
 ```
 RESUME: The Eiffel Tower (started 2026-12-19 13:05)
-Playbook: PLAYBOOK.md v4.0.0-rc1 (or the four part links)
+Playbook: PLAYBOOK.md v4.0.0-rc2 (or the four part links)
 Film: 16:9, 60 s, intro 2 clips + 6 scenes.
 Project: Eiffel Tower - documentary
 Presenter: My AI Characters, "Nathan Cole - presenter sheet"
