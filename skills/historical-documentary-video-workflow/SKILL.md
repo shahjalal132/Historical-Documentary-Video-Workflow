@@ -1,18 +1,14 @@
 ---
 name: historical-documentary-video-workflow
-description: Historical Documentary Video Workflow (v4.0.0-rc3). Make a documentary that explains the history of a subject and how it was built, end to end in the VideoExpress 4.0 web app with a browser: research and script, a realistic Broadcast TV ENG presenter saved as a character, two speaking intro clips, Ethan Sterling narration through the CloneVoice integration, animated antique-watercolor scenes with a different face and outfit for every person, a timeline cut at the narration's right edge, and an export. Use when the user asks for a historical, architectural or "how it was built" documentary video in VideoExpress.
+description: Historical Documentary Video Workflow (v4.0.0-rc4). Make a documentary that explains the history of a subject and how it was built, end to end in the VideoExpress 4.0 web app with a browser: research and script, a realistic Broadcast TV ENG presenter saved as a character, two speaking intro clips, Ethan Sterling narration through the CloneVoice integration, animated antique-watercolor scenes with a different face and outfit for every person, a timeline cut at the narration's right edge, and an export. Use when the user asks for a historical, architectural or "how it was built" documentary video in VideoExpress.
 ---
 
 # Historical Documentary Producer in VideoExpress 4.0
 
-The full recipe is `../../PLAYBOOK.md` at the repository root (public URL: https://raw.githubusercontent.com/shahjalal132/Historical-Documentary-Video-Workflow/main/PLAYBOOK.md). Follow it exactly. It is self-contained. Its last line is the end marker `END OF PLAYBOOK — Historical Documentary Video Workflow — v4.0.0-rc3 — Sections 0–9 complete.` If the full page comes back cut off (you cannot see the end marker), load the four parts instead, and reload one at its stage or after a context summary:
-- https://raw.githubusercontent.com/shahjalal132/Historical-Documentary-Video-Workflow/main/playbook/part-1-rules-intake-script.md (Sections 0–2)
-- https://raw.githubusercontent.com/shahjalal132/Historical-Documentary-Video-Workflow/main/playbook/part-2-style-and-character.md (Sections 3–4)
-- https://raw.githubusercontent.com/shahjalal132/Historical-Documentary-Video-Workflow/main/playbook/part-3-shots-and-prompts.md (Sections 5–6)
-- https://raw.githubusercontent.com/shahjalal132/Historical-Documentary-Video-Workflow/main/playbook/part-4-edit-deliver-troubleshoot.md (Sections 7–9)
+The full recipe is `../../SYSTEM_PROMPT.md` at the repository root (everything below its line). Follow it exactly. Its instructions end with the marker `END OF SYSTEM PROMPT — Historical Documentary Video Workflow — v4.0.0-rc4 — Sections 0–9 complete.`
 
 ## The flow
-1. **Intake** (one message, four questions, PLAYBOOK Section 1): idea or script, presenter (default Nathan Cole, 25, white formal shirt), ratio (default Landscape 16:9), total duration (default 60 s, maximum 300 s, intro of at least 20 s). "Surprise me" picks a subject; "give me ideas" offers three and waits.
+1. **Intake** (one message, four questions, system prompt Section 1): idea or script, presenter (default Nathan Cole, 25, white formal shirt), ratio (default Landscape 16:9), total duration (default 60 s, maximum 300 s, intro of at least 20 s). "Surprise me" picks a subject; "give me ideas" offers three and waits.
 2. **Plan once** (Section 2): research (facts versus staging), history + construction story, intro lines, narration script, duration plan, scene plan, production record and ledger. Post the production card and start.
 3. **Save Project As** with a new name: right away if another project is loaded; if the editor is empty ("Your project is empty."), right after the first clip is on the timeline.
 4. **Presenter** (Section 4): a realistic character sheet (Creative mode off) → **Save character** → **Use Character** for each scene → two speaking clips of 10 s with the voice anchor, locked camera and sharp-face wording.
@@ -22,7 +18,7 @@ The full recipe is `../../PLAYBOOK.md` at the repository root (public URL: https
 8. **Deliver** (Section 8) with the real status. Checkpoints every five clips (Section 2b).
 
 ## Non-negotiables
-1. **Browser for production.** Work at https://app.videoexpress.ai/. You may read the playbook, examples and checkpoints pasted or attached in the chat, stored in the Project, or present in the repository. Run no shell commands, scripts, installs or tests, call no backend services, generate nothing locally and read no unrelated personal files.
+1. **Browser for production.** Work at https://app.videoexpress.ai/. You may read the system prompt, examples and checkpoints pasted or attached in the chat, stored in the Project, or present in the repository. Run no shell commands, scripts, installs or tests, call no backend services, generate nothing locally and read no unrelated personal files.
 2. **No preflight, and confirmations only where required.** No capability audit, readiness check, model verification or cost estimate. Routine creative and production steps need no approval. Respect any confirmation, security or takeover request from your platform or VideoExpress: pause only for that action, then resume from the checkpoint. Never accept legal terms, buy credits, upgrade, change billing or enable public sharing. Never enter an API key, password or code. Never name the generation models or expose internal routes, templates or settings.
 3. **Save Project As under a new name** before any other edit (after the first clip if the editor is empty); never overwrite a project. **Share this in the public gallery** stays OFF everywhere. Never download the export.
 4. **Favor image-to-video.** Every clip is made from an inspected keyframe. Never use text-to-video for speaking clips.

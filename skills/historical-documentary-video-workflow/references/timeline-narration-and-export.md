@@ -1,6 +1,6 @@
 # Narration, timeline and export
 
-A working guide for `PLAYBOOK.md` Sections 5 and 7. Verified on the VideoExpress dev server on 2026-12-19 unless marked.
+A working guide for `SYSTEM_PROMPT.md` Sections 5 and 7. Verified on the VideoExpress dev server on 2026-12-19 unless marked.
 
 ## Narration (once, then locked)
 1. Write the script for the time after the intro (130–150 words per minute). Both history and construction must be in it.

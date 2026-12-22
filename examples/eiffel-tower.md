@@ -1,8 +1,8 @@
 # Example production: The Eiffel Tower
 
-> **Made with v4.0.0-rc1.** It uses the earlier presenter (Daniel Reed) and the earlier presenter photo wording. For rc2, use Nathan Cole and the Section 3a/3b identity, voice anchor and smartphone realism wording from `PLAYBOOK.md`; the scene, people, narration and timeline prompts still apply.
+> **Made with v4.0.0-rc1.** It uses the earlier presenter (Daniel Reed) and the earlier presenter photo wording. For rc2, use Nathan Cole and the Section 3a/3b identity, voice anchor and smartphone realism wording from `SYSTEM_PROMPT.md`; the scene, people, narration and timeline prompts still apply.
 
-A complete production built exactly to `PLAYBOOK.md`, from the dev-server run of 2026-12-19 and its fix pass. These are the **final** prompts (after manual QA fixed the plastic presenter, the blurry face, the twin workers and the painted dates). Copy the shape, not the facts: rewrite the identity, period, people and actions for your own subject.
+A complete production built exactly to `SYSTEM_PROMPT.md`, from the dev-server run of 2026-12-19 and its fix pass. These are the **final** prompts (after manual QA fixed the plastic presenter, the blurry face, the twin workers and the painted dates). Copy the shape, not the facts: rewrite the identity, period, people and actions for your own subject.
 
 Dev-server numbers: 2 intro clips (10.125 s each) + 6 scenes, narration 37.6 s, export 57.9 s, 1920×1080. Not yet checked on production.
 
@@ -123,7 +123,7 @@ Image scene text:
 1887, an ironworks workshop outside Paris with a high timber roof and skylights: two clearly different ironworkers at a heavy iron workbench. On the left, a stocky grey-bearded man of about fifty-five, broad nose and weathered ruddy face, in a faded pale-blue patched work smock with sleeves pushed up, a dark brown leather apron, brown corduroy trousers and a flat brown wool cap, measures a long flat wrought-iron plate with a steel rule and calipers. On the right, a lean clean-shaven young man of about twenty with a thin face and dark curly hair, bareheaded, in a collarless off-white linen shirt with rolled sleeves, a dark grey wool waistcoat, black trousers held by braces and a short canvas apron, turns the crank handle of a cast-iron hand-operated drill press, drilling a rivet hole. They differ in age, face, build, hair and clothing; no two people look alike. Behind them, stacks of identical riveted iron girders and lattice sections lie on timber trestles. Each man's garment cut, fabric, colors, footwear and accessories stay his own throughout. No writing, numbers, dates, signatures or labels anywhere in the picture.
 ```
 
-(This scene opened with a year and came out clean; the safer form for a new production is "in the 1880s", see PLAYBOOK 3i.)
+(This scene opened with a year and came out clean; the safer form for a new production is "in the 1880s", see system prompt Section 3i.)
 
 Video prompt:
 

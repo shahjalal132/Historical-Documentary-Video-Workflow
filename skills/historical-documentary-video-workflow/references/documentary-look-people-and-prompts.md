@@ -1,6 +1,6 @@
 # Documentary look, people and prompts
 
-A working guide for writing the prompts in `PLAYBOOK.md` Sections 3, 4 and 6. Everything here was verified in the dev-server run and its manual-QA fix pass (2026-12-19). Copy-ready finished prompts are in `../../../examples/eiffel-tower.md`.
+A working guide for writing the prompts in `SYSTEM_PROMPT.md` Sections 3, 4 and 6. Everything here was verified in the dev-server run and its manual-QA fix pass (2026-12-19). Copy-ready finished prompts are in `../../../examples/eiffel-tower.md`.
 
 ## Prompt skeletons
 
@@ -15,7 +15,7 @@ A working guide for writing the prompts in `PLAYBOOK.md` Sections 3, 4 and 6. Ev
 
 ## What went wrong in the first run, and the fix
 
-| Defect found in manual QA | Cause | Fix now in the playbook |
+| Defect found in manual QA | Cause | Fix now in the system prompt |
 |---|---|---|
 | Presenter looked plastic or over-graded | Cinematic DSLR / glossy wording or `Creative mode ON` | **Broadcast TV ENG (PBS/BBC)** style: `Image Type: Photorealistic (Cinematic)`, Creative mode OFF, Auto-enhance OFF, overcast key light, real pores, neutral broadcast color profile (not teal-and-orange, not glossy) |
 | Presenter face blurry in the clip | The video step softens faces; one clip had a slow push-in | Locked-off camera, "tack-sharp … no smoothing, no motion blur and no focus drift", no camera moves while speaking |
@@ -33,7 +33,7 @@ A working guide for writing the prompts in `PLAYBOOK.md` Sections 3, 4 and 6. Ev
 Regenerate once if it fails. If the second image is worse, keep the better and note it in the ledger.
 
 ## Locks to repeat
-- **Voice anchor** in every speaking clip (exact text in `PLAYBOOK.md` 3a).
+- **Voice anchor** in every speaking clip (exact text in `SYSTEM_PROMPT.md` 3a).
 - **Style lock** at the start of every image prompt; one sentence at the end of every video prompt.
 - **Costume** description per person in every prompt, ending with the unchanged-garments line.
 - **Architecture** geometry whenever the landmark appears.

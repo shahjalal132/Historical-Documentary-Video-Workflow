@@ -1,6 +1,6 @@
 # Example packs
 
-Copy-ready productions built exactly to `PLAYBOOK.md`: same sections, locks, prompt forms and timeline steps. Every prompt is written out in full, with the style lock, the identity and the voice anchor spelled out every time, so nothing has to be filled in from memory.
+Copy-ready productions built exactly to `SYSTEM_PROMPT.md`: same sections, locks, prompt forms and timeline steps. Every prompt is written out in full, with the style lock, the identity and the voice anchor spelled out every time, so nothing has to be filled in from memory.
 
 | Pack | File | Ratio | Length | Clips | Cast |
 |---|---|---|---|---|---|
@@ -9,7 +9,7 @@ Copy-ready productions built exactly to `PLAYBOOK.md`: same sections, locks, pro
 ## How to use
 
 1. **Connect CloneVoice** in your VideoExpress profile, then open Create with AI → **Create Video From Prompt**.
-2. **Make the presenter** per `PLAYBOOK.md` Section 4: the character sheet, then **Save character**, then **Use Character** for each presenter scene. Check the face at full size.
+2. **Make the presenter** per `SYSTEM_PROMPT.md` Section 4: the character sheet, then **Save character**, then **Use Character** for each presenter scene. Check the face at full size.
 3. **Paste the prompts** clip by clip: set the pack's settings (Image Type, Creative mode, Consistent Character, Advanced Mode, Video Only, Manual Video Length), paste the **Image Prompt**, **Create Image**, inspect it, click the intended image, paste the **Video and Audio Prompt**, set and read the length, check the public gallery is off, **Create Video** once.
 4. **Make the narration** once (Section 5), then assemble, cut at the audio edge and export (Section 7).
 

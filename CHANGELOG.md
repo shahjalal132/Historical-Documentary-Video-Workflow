@@ -1,5 +1,12 @@
 # Changelog
 
+## v4.0.0-rc4 (2026-12-22): one standalone system prompt
+
+### Changed
+- **`SYSTEM_PROMPT.md` now holds every instruction** (Sections 0–9). The prompt no longer opens a playbook from GitHub, so it works the same when pasted into a chat, added to a Project or copied from the community page.
+- **Removed** `PLAYBOOK.md`, the four `playbook/` part files, `PROMPT_COMPACT.md` and `tools/split_playbook.py`; every file now points to `SYSTEM_PROMPT.md`.
+- The instruction text is the same as v4.0.0-rc3, apart from wording that referred to the playbook files.
+
 ## 4.0.0-rc3 (2026-12-22): switch presenter image style to Broadcast TV ENG (PBS/BBC)
 
 - **What changed and why:** After the image-generation model changed, a 10-variation comparison test (Intro A, 10 s speaking presenter at the Roman Colosseum, 2026-12-22, dev server) selected **V7 — Broadcast TV ENG (PBS/BBC documentary)** as the best-looking realistic presenter style. Updated `PLAYBOOK.md` (3b, Section 4), `SYSTEM_PROMPT.md`, `PROMPT_COMPACT.md`, `SKILL.md`, and `documentary-look-people-and-prompts.md` to **`Image Type: Photorealistic (Cinematic)`**, **Creative mode OFF**, **Auto-enhance OFF**, with the exact PBS/BBC 2/3-inch ENG broadcast wording and neutral color profile (replacing the earlier 24 mm smartphone deep-DOF wording).

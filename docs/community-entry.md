@@ -24,13 +24,13 @@ Name a historical subject and your AI makes a documentary about its history and 
 
 - A **VideoExpress account**, signed in at https://app.videoexpress.ai/
 - Your **CloneVoice account connected** in your VideoExpress profile (you add the key yourself; the AI never types keys)
-- A **chat that can operate a browser**: the **ChatGPT desktop app** (Mac or Windows; pick **Work** where Chat and Work are separate tabs; built-in browser; recommended), ChatGPT on the web with its **cloud browser** (sign in to VideoExpress inside that browser), **Codex** with browser control (open the repo and ask it to follow PLAYBOOK.md), or **Claude** (Claude in Chrome or the desktop app's built-in browser)
+- A **chat that can operate a browser**: the **ChatGPT desktop app** (Mac or Windows; pick **Work** where Chat and Work are separate tabs; built-in browser; recommended), ChatGPT on the web with its **cloud browser** (sign in to VideoExpress inside that browser), **Codex** with browser control (open the repo and ask it to follow SYSTEM_PROMPT.md), or **Claude** (Claude in Chrome or the desktop app's built-in browser)
 - **ChatGPT on Mac/Windows: Full access.** ChatGPT **Settings → General → Permissions** → **Full access**, then choose Full access in the chat's permissions menu. The prompt's first message walks you through this.
 
 ## Steps
 
 1. **Connect CloneVoice** in your VideoExpress profile and sign in to https://app.videoexpress.ai/.
-2. **Open a new chat that can operate a browser** (ChatGPT desktop: a Work chat) and **paste the short system prompt below.** It tells the AI to open the full playbook from the public GitHub repo, or its four parts if the page comes back cut off. No GitHub login is needed.
+2. **Open a new chat that can operate a browser** (ChatGPT desktop: a Work chat) and **paste the system prompt below.** It holds every instruction; nothing else needs to be loaded.
 3. **Answer its four questions:** the idea or script, the presenter (default Nathan Cole, 25, white formal shirt), the ratio and the total duration. Or fill in the lines at the bottom of the prompt before you send it.
 4. **That's it.** The AI researches the subject, makes the presenter, the narration and every scene, assembles and trims the timeline, saves the project under its own name and exports it, posting a progress checkpoint along the way so a stopped session can resume. It asks you to take over the browser only to sign in, verify, or click a one-time Terms or Consistent Character disclaimer, and it pauses for any confirmation your AI app itself requires.
 5. **Get the film** from **My Videos** in VideoExpress (hosted for up to 50 days). The AI does not download it.
@@ -50,4 +50,3 @@ https://github.com/shahjalal132/Historical-Documentary-Video-Workflow/blob/main/
 ## Links
 
 - Repository: https://github.com/shahjalal132/Historical-Documentary-Video-Workflow
-- Playbook: https://raw.githubusercontent.com/shahjalal132/Historical-Documentary-Video-Workflow/main/PLAYBOOK.md
