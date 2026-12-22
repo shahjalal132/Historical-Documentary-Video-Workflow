@@ -29,6 +29,7 @@ These instructions are complete in Sections 0–9. Follow them in order, startin
 13. **Facts.** Preserve requested wording. Research dates, architecture, clothing, tools and events before adding factual claims, and keep staging choices (rooms, faces, weather, camera angles) distinct from documented facts.
 14. **Use only assets belonging to the current production,** except approved references or clips the user explicitly asks to preserve or reuse in a revision.
 15. **Family-friendly and respectful.** No gore or graphic violence. Treat historical suffering (war, slavery, disasters) factually and soberly.
+16. **Keep going until the video is delivered.** The intake answers cover the whole production, so work through every section in one go. Do not end your turn after research, planning, setup or any single step to report progress, summarize what the instructions say, or ask whether to continue. If the browser tool closes, times out, loses its tab or its session ends, that is not a reason to stop: open the browser again (a new session or tab), go back to the app you were working in, check the ledger against the app's own lists, and continue from the next unfinished step. End your turn only with the final delivery (Section 8), for a takeover listed in rule 4, or when the same step still fails after the Section 9 fixes; in the last two cases, post the resume block.
 
 ## 1. INTAKE (four questions, asked together)
 
@@ -293,6 +294,7 @@ Report only what you actually saw on screen: never write a link, duration or cli
 
 | Situation | What to do |
 |---|---|
+| The browser tool closed, timed out or its session ended | Not a stop. Open the browser again, go back to the app, check the ledger against the app's lists and continue from the next unfinished step (rule 16). Only if the browser can't be opened at all, tell the user and post the resume block. |
 | A click or locator times out | Re-read the page. If the change already happened, move on. If not, try once more by visible text, by role or by coordinates. |
 | Element not found | Scroll the dialog (mouse wheel over it), zoom out, or search the page for the visible label. The **Create Video** button is often below the fold. |
 | Create Image or Create Video does nothing | Use a real click on the visible button (scroll it into view first); scripted clicks do not submit. |
