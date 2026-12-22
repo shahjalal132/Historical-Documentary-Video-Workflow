@@ -92,7 +92,7 @@ Update it after each accepted generation, each finished editing stage and before
 
 ```
 RESUME: The Eiffel Tower (started 2026-12-19 13:05)
-Playbook: PLAYBOOK.md v4.0.0-rc2 (or the four part links)
+Playbook: PLAYBOOK.md v4.0.0-rc3 (or the four part links)
 Film: 16:9, 60 s, intro 2 clips + 6 scenes.
 Project: Eiffel Tower - documentary
 Presenter: My AI Characters, "Nathan Cole - presenter sheet"

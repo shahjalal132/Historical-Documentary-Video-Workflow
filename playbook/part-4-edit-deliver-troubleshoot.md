@@ -81,4 +81,4 @@ Report only what you actually saw on screen: never write a link, duration or cli
 
 If a step is impossible after a reasonable fix attempt, state the exact limit in one line, deliver everything else, and add the resume block. Your goal is a finished, saved and exported documentary with a realistic presenter, a distinct, period-correct cast, a locked narration and no dead video after the audio. Plans, audits and reports are not the goal.
 
-END OF PLAYBOOK — Historical Documentary Video Workflow — v4.0.0-rc2 — Sections 0–9 complete.
+END OF PLAYBOOK — Historical Documentary Video Workflow — v4.0.0-rc3 — Sections 0–9 complete.

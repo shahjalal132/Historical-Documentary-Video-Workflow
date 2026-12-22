@@ -1,10 +1,10 @@
-# Historical Documentary Video Workflow: VideoExpress 4.0 (v4.0.0-rc2)
+# Historical Documentary Video Workflow: VideoExpress 4.0 (v4.0.0-rc3)
 
 **Name a historical subject and get back a documentary that explains its history and how it was built: a realistic presenter introduction, then animated antique-watercolor scenes with Ethan Sterling narration, exported as a finished video.**
 
 Your AI agent does the rest inside [VideoExpress](https://app.videoexpress.ai/). It researches the subject, writes the script and the scene plan, makes a realistic presenter and saves him as a reusable character, generates two speaking intro clips with one consistent voice, creates the narration with the CloneVoice integration, makes every watercolor keyframe and animated clip (a different face and outfit for every person on screen), assembles the timeline, cuts the video exactly at the end of the narration and exports it. No audits and no approval rounds for routine creative steps: one reply from you, one finished video back.
 
-> **Status: release candidate (v4.0.0-rc2, 2026-12-20).** Rewritten for VideoExpress 4.0 and tested end to end on the **dev server only** (The Eiffel Tower, 57.9 s). Production has not been checked yet. See [CHANGELOG.md](CHANGELOG.md) for what changed and what is not yet verified.
+> **Status: release candidate (v4.0.0-rc3, 2026-12-22).** Rewritten for VideoExpress 4.0. Tested on the **dev server only** (`The Eiffel Tower`, 57.9 s; `The Panama Canal`, 124.36 s; `The Brooklyn Bridge`, 195.10 s; plus a 10-variation image-model presenter test on 2026-12-22 selecting **Broadcast TV ENG PBS/BBC**). Production is the default URL (`https://app.videoexpress.ai/`) and has not been checked yet. See [CHANGELOG.md](CHANGELOG.md) for what changed and what is not yet verified.
 
 **Community page:** Historical Documentary Video Workflow (see [docs/community-entry.md](docs/community-entry.md))
 

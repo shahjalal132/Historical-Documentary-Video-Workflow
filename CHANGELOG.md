@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.0.0-rc3 (2026-12-22): switch presenter image style to Broadcast TV ENG (PBS/BBC)
+
+- **What changed and why:** After the image-generation model changed, a 10-variation comparison test (Intro A, 10 s speaking presenter at the Roman Colosseum, 2026-12-22, dev server) selected **V7 — Broadcast TV ENG (PBS/BBC documentary)** as the best-looking realistic presenter style. Updated `PLAYBOOK.md` (3b, Section 4), `SYSTEM_PROMPT.md`, `PROMPT_COMPACT.md`, `SKILL.md`, and `documentary-look-people-and-prompts.md` to **`Image Type: Photorealistic (Cinematic)`**, **Creative mode OFF**, **Auto-enhance OFF**, with the exact PBS/BBC 2/3-inch ENG broadcast wording and neutral color profile (replacing the earlier 24 mm smartphone deep-DOF wording).
+- **Housekeeping:** Added `tools/split_playbook.py` to regenerate `playbook/part-1..4`; trimmed `PROMPT_COMPACT.md` under 11,000 bytes; bumped all version markers to `v4.0.0-rc3`. Production (`https://app.videoexpress.ai/`) remains the default server everywhere.
+- **Not yet verified:** Full end-to-end documentary run with the new Broadcast TV ENG presenter style (this test covered Intro A only), the production server, and Vertical 9:16.
+
 ## 4.0.0-rc2 (2026-12-21): lock V4 presenter style and new default presenter (Nathan Cole)
 
 After a full 2-minute dev-server test run (The Panama Canal, 124.36 s, 16 clips) and a 10-variation presenter image-style comparison:
